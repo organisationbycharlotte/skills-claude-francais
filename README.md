@@ -37,3 +37,20 @@ Cette bibliothèque accueillera progressivement des skills Claude en français p
 Le digital qui te simplifie la vie.
 
 © 2026 Organisation by Charlotte.
+
+## Télécharger nos skills Claude gratuits
+
+| Skill | Utilité | Téléchargement |
+|---|---|---|
+| Exemple ou vraie modification | Distinguer une simulation d'une modification réelle | [Télécharger](https://github.com/organisationbycharlotte/skills-claude-francais/releases/latest/download/exemple-ou-vraie-modification.zip) |
+| Organisation entreprise | Structurer son organisation professionnelle | [Télécharger](https://github.com/organisationbycharlotte/skills-claude-francais/releases/latest/download/organisation-entreprise.zip) |
+| Organiser mon Claude | Mieux organiser son environnement Claude | [Télécharger](https://github.com/organisationbycharlotte/skills-claude-francais/releases/latest/download/organiser-mon-claude.zip) |
+| Ranger sans doublons | Organiser ses ressources en évitant les doublons | [Télécharger](https://github.com/organisationbycharlotte/skills-claude-francais/releases/latest/download/ranger-sans-doublons.zip) |
+| Règles de sécurité | Adopter de bonnes pratiques de sécurité | [Télécharger](https://github.com/organisationbycharlotte/skills-claude-francais/releases/latest/download/regles-de-securite.zip) |
+
+## Envie d'aller plus loin avec l'intelligence artificielle ?
+
+Découvrez nos formations IA pour débutants et nos skills spécialisés en français sur notre site officiel.
+
+[Découvrir Organisation by Charlotte](https://organisationbycharlotte.com/)
+
